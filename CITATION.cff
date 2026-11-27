@@ -14,7 +14,7 @@ authors:
   - family-names: Grilli
     given-names: Jacopo
 license: MIT
-repository-code: "TODO: GitHub URL"
+repository-code: "https://github.com/epigani/bet-hedging-metabolic-allocation"
 doi: "TODO: Zenodo DOI"
 preferred-citation:
   type: article
