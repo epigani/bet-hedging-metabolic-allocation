@@ -47,4 +47,4 @@ julia --project=. sim/simulate_evolution.jl
 - Numerical controls (number of phenotypes `NPHENO`, mutation steps, seeding, pruning, lineage cap `K`) matter for finite-time results; fast modes change several of them, listed in each README.
 
 ## License and citation
-MIT (see `LICENSE`). Please cite the paper (see `CITATION.cff`).
+MIT (see `LICENSE`). Please cite the paper (see `CITATION.cff`). The code (v1.0.0) is archived on Zenodo: [doi:10.5281/zenodo.25529487](https://doi.org/10.5281/zenodo.25529487).

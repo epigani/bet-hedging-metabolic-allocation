@@ -16,6 +16,7 @@ authors:
 license: MIT
 repository-code: "https://github.com/epigani/bet-hedging-metabolic-allocation"
 version: 1.0.0
+doi: 10.5281/zenodo.25529487
 preferred-citation:
   type: article
   title: "Environmental Noise and Lag Select Distinct Phenotypic Bet Hedging in Microbial Metabolic Allocation"
