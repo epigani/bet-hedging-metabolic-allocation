@@ -1,6 +1,6 @@
 name = "EvoPhenotypes"
 uuid = "8c50e665-aca4-4ea3-a27d-222668d34994"
-authors = ["Emanuele Pigani <epigani@ictp.it>", "Jacopo Grilli <jgrilli.ictp.it>"]
+authors = ["Emanuele Pigani", "Jacopo Grilli"]
 
 [deps]
 CSV = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"

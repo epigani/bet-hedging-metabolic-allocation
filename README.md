@@ -1,6 +1,6 @@
 # Metabolic bet hedging in serial dilution: code
 
-Code for the paper **"Environmental Noise and Lag Select Distinct Phenotypic Bet Hedging in Microbial Metabolic Allocation"** (E. Pigani, R. M. Y. Omer, O. Mazzarisi, G. Giuliani, J. Grilli; bioRxiv / PRX Life, TODO: link).
+Code for the paper **"Environmental Noise and Lag Select Distinct Phenotypic Bet Hedging in Microbial Metabolic Allocation"** (E. Pigani, R. M. Y. Omer, O. Mazzarisi, G. Giuliani, J. Grilli; bioRxiv 2026, [doi:10.64898/2026.11.27.769635](https://doi.org/10.64898/2026.11.27.769635)).
 
 The repository contains the simulator and the analysis and figure scripts only (no simulation outputs). Every figure of the paper that comes from simulations or equations has a pipeline that regenerates it, in two modes:
 

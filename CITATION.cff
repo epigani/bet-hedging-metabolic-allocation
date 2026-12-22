@@ -15,7 +15,7 @@ authors:
     given-names: Jacopo
 license: MIT
 repository-code: "https://github.com/epigani/bet-hedging-metabolic-allocation"
-doi: "TODO: Zenodo DOI"
+version: 1.0.0
 preferred-citation:
   type: article
   title: "Environmental Noise and Lag Select Distinct Phenotypic Bet Hedging in Microbial Metabolic Allocation"
@@ -31,4 +31,5 @@ preferred-citation:
     - family-names: Grilli
       given-names: Jacopo
   year: 2026
-  notes: "bioRxiv preprint / PRX Life, TODO: DOI"
+  journal: "bioRxiv"
+  doi: 10.64898/2026.11.27.769635
